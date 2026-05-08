@@ -1,4 +1,4 @@
-<![CDATA[<div align="center">
+<div align="center">
 
 # 📦 iCargo — Flutter MVP
 
@@ -17,9 +17,12 @@ Built with Flutter · Material Design 3 · Clean Architecture
 
 ## 🚀 Overview
 
-A **Minimum Viable Product** for a cargo delivery tracking application. The app provides an intuitive interface for users to monitor shipments from a warehouse in China through customs and all the way to local pickup points.
+A **Minimum Viable Product** for a cargo delivery tracking application.
+The app provides an intuitive interface for users to monitor shipments
+from a warehouse in China through customs and all the way to local pickup points.
 
-This MVP demonstrates a production-ready UI layer with a component-based architecture, ready to be connected to a real backend.
+This MVP demonstrates a production-ready UI layer with a component-based
+architecture, ready to be connected to a real backend.
 
 ---
 
@@ -33,6 +36,7 @@ This MVP demonstrates a production-ready UI layer with a component-based archite
 | **👤 Profile** | User profile placeholder (coming soon) |
 
 ### UI Highlights
+
 - 🎨 Custom **brand color system** (`AppColors`) with blue accent palette
 - 🌈 **Gradient promo banner** with glow circle decorations
 - 📐 Reusable **widget library** — 7 custom components
@@ -45,22 +49,22 @@ This MVP demonstrates a production-ready UI layer with a component-based archite
 
 ```
 lib/
-├── main.dart                  # App entry point
+├── main.dart                    # App entry point
 ├── theme/
-│   └── app_theme.dart         # Colors, gradients & ThemeData
+│   └── app_theme.dart           # Colors, gradients & ThemeData
 ├── screens/
-│   ├── home_shell.dart        # Bottom nav shell with IndexedStack
-│   ├── home_screen.dart       # Main dashboard
-│   ├── orders_screen.dart     # Order status list
-│   └── placeholder_screen.dart # Reusable "coming soon" screen
+│   ├── home_shell.dart          # Bottom nav shell with IndexedStack
+│   ├── home_screen.dart         # Main dashboard
+│   ├── orders_screen.dart       # Order status list
+│   └── placeholder_screen.dart  # Reusable "coming soon" screen
 └── widgets/
-    ├── brand_logo.dart        # Styled "iCargo" logo (RichText)
-    ├── promo_banner.dart      # Gradient banner with CTA button
-    ├── info_pill_card.dart    # Delivery/pricing info pills
-    ├── service_tile.dart      # Service grid tiles
-    ├── section_title.dart     # Section headers
+    ├── brand_logo.dart          # Styled "iCargo" logo (RichText)
+    ├── promo_banner.dart        # Gradient banner with CTA button
+    ├── info_pill_card.dart      # Delivery/pricing info pills
+    ├── service_tile.dart        # Service grid tiles
+    ├── section_title.dart       # Section headers
     ├── status_summary_card.dart # Order count summary cards
-    └── socials_row.dart       # Social media icon row
+    └── socials_row.dart         # Social media icon row
 ```
 
 ---
@@ -82,7 +86,7 @@ lib/
 
 ### Prerequisites
 
-- [Flutter SDK](https://docs.flutter.dev/get-started/install) ≥ 3.11
+- [Flutter SDK](https://docs.flutter.dev/get-started/install) >= 3.11
 - A connected device, emulator, or Chrome browser
 
 ### Run the App
@@ -105,7 +109,7 @@ flutter run -d windows   # desktop
 
 ## 📸 Screens
 
-> _Screenshots will be added here as the app progresses._
+> Screenshots will be added here as the app progresses.
 
 | Home | Orders |
 |------|--------|
@@ -132,7 +136,8 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 
 ---
 
----
+<br>
+<br>
 
 <div align="center">
 
@@ -146,9 +151,12 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 
 ## 🚀 Описание
 
-**Minimum Viable Product** — приложение для отслеживания доставки грузов. Пользователь может следить за посылками от склада в Китае, через таможню и до пункта выдачи.
+**Minimum Viable Product** — приложение для отслеживания доставки грузов.
+Пользователь может следить за посылками от склада в Китае, через таможню
+и до пункта выдачи.
 
-Этот MVP демонстрирует готовый UI-слой с компонентной архитектурой, готовый к подключению реального бэкенда.
+Этот MVP демонстрирует готовый UI-слой с компонентной архитектурой,
+готовый к подключению реального бэкенда.
 
 ---
 
@@ -162,6 +170,7 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 | **👤 Профиль** | Профиль пользователя (в разработке) |
 
 ### Особенности UI
+
 - 🎨 Кастомная **система цветов** (`AppColors`) с синим акцентом
 - 🌈 **Градиентный промо-баннер** с декоративными свечениями
 - 📐 Библиотека **переиспользуемых виджетов** — 7 компонентов
@@ -174,22 +183,22 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 
 ```
 lib/
-├── main.dart                  # Точка входа
+├── main.dart                    # Точка входа
 ├── theme/
-│   └── app_theme.dart         # Цвета, градиенты, ThemeData
+│   └── app_theme.dart           # Цвета, градиенты, ThemeData
 ├── screens/
-│   ├── home_shell.dart        # Оболочка с нижней навигацией
-│   ├── home_screen.dart       # Главный экран
-│   ├── orders_screen.dart     # Список заказов по статусам
-│   └── placeholder_screen.dart # Заглушка "в разработке"
+│   ├── home_shell.dart          # Оболочка с нижней навигацией
+│   ├── home_screen.dart         # Главный экран
+│   ├── orders_screen.dart       # Список заказов по статусам
+│   └── placeholder_screen.dart  # Заглушка "в разработке"
 └── widgets/
-    ├── brand_logo.dart        # Логотип «iCargo»
-    ├── promo_banner.dart      # Градиентный баннер с кнопкой
-    ├── info_pill_card.dart    # Карточки-пилюли (доставка/цена)
-    ├── service_tile.dart      # Плитки сервисов
-    ├── section_title.dart     # Заголовки секций
+    ├── brand_logo.dart          # Логотип «iCargo»
+    ├── promo_banner.dart        # Градиентный баннер с кнопкой
+    ├── info_pill_card.dart      # Карточки-пилюли (доставка/цена)
+    ├── service_tile.dart        # Плитки сервисов
+    ├── section_title.dart       # Заголовки секций
     ├── status_summary_card.dart # Карточки сводки заказов
-    └── socials_row.dart       # Ряд иконок соцсетей
+    └── socials_row.dart         # Ряд иконок соцсетей
 ```
 
 ---
@@ -198,7 +207,7 @@ lib/
 
 ### Требования
 
-- [Flutter SDK](https://docs.flutter.dev/get-started/install) ≥ 3.11
+- [Flutter SDK](https://docs.flutter.dev/get-started/install) >= 3.11
 - Подключённое устройство, эмулятор или браузер Chrome
 
 ### Запуск
@@ -229,4 +238,3 @@ flutter run -d windows   # десктоп
 - [ ] Калькулятор стоимости доставки
 - [ ] Мультиязычность (KZ, EN, RU)
 - [ ] Тёмная тема
-]]>
